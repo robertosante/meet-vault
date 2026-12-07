@@ -1,0 +1,11 @@
+/.bundle/
+/coverage/
+/pkg/
+/.ruby-lsp/
+/.DS_Store
+/credentials.json
+/token.json
+/client_secret*.json
+/client_id*.json
+/google_credentials*.json
+*.gem

@@ -1,0 +1,16 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+if Gem::Version.new(RUBY_VERSION) < Gem::Version.new("3.2")
+  mise = ENV.fetch("PATH", "").split(File::PATH_SEPARATOR)
+    .map { |directory| File.join(directory, "mise") }
+    .find { |path| File.file?(path) && File.executable?(path) }
+  if mise && ENV["MEET_VAULT_MISE_BOOTSTRAP"] != "1"
+    exec({ "MEET_VAULT_MISE_BOOTSTRAP" => "1" }, mise, "exec", "--", File.expand_path($PROGRAM_NAME), *ARGV)
+  end
+  abort("Meet Vault requires Ruby 3.2 or newer. Current Ruby: #{RUBY_VERSION}")
+end
+
+puts "Installing Ruby dependencies..."
+system(Gem.ruby, "-S", "bundle", "install") || abort("Bundler could not install the dependencies.")
+puts "Done. Run `bin/meet-vault setup` to choose your meeting folder."

@@ -1,0 +1,54 @@
+{
+  "conference": {
+    "name": "conferenceRecords/conf_abc123",
+    "startTime": "2026-07-29T16:00:00Z",
+    "endTime": "2026-07-29T16:30:00Z",
+    "space": "spaces/space_123"
+  },
+  "space": {
+    "name": "spaces/space_123",
+    "meetingUri": "https://meet.google.com/abc-defg-hij",
+    "meetingCode": "abc-defg-hij"
+  },
+  "transcripts": [
+    {
+      "name": "conferenceRecords/conf_abc123/transcripts/transcript_1",
+      "state": "FILE_GENERATED",
+      "startTime": "2026-07-29T16:00:05Z",
+      "endTime": "2026-07-29T16:29:50Z"
+    }
+  ],
+  "entries": [
+    {
+      "name": "conferenceRecords/conf_abc123/transcripts/transcript_1/entries/entry_2",
+      "participant": "conferenceRecords/conf_abc123/participants/person_2",
+      "text": "We should ship the mobile import first.",
+      "languageCode": "en-US",
+      "startTime": "2026-07-29T16:01:12Z",
+      "endTime": "2026-07-29T16:01:18Z"
+    },
+    {
+      "name": "conferenceRecords/conf_abc123/transcripts/transcript_1/entries/entry_1",
+      "participant": "conferenceRecords/conf_abc123/participants/person_1",
+      "text": "Let's review the Android workflow.",
+      "languageCode": "en-US",
+      "startTime": "2026-07-29T16:00:10Z",
+      "endTime": "2026-07-29T16:00:16Z"
+    }
+  ],
+  "participants": [
+    {
+      "name": "conferenceRecords/conf_abc123/participants/person_1",
+      "signedinUser": {
+        "user": "users/1001",
+        "displayName": "Roberto Santelices"
+      }
+    },
+    {
+      "name": "conferenceRecords/conf_abc123/participants/person_2",
+      "anonymousUser": {
+        "displayName": "Ana Pérez"
+      }
+    }
+  ]
+}
